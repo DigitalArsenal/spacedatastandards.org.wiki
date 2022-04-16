@@ -1,6 +1,6 @@
 # SpaceDataStandards.org
 
-Like it says in the [README](https://github.com/DigitalArsenal/spacedatastandards.org/blob/master/README.md), we're here to create new modern data standards for space data. The current state of standardization in government and industry is somewhere between punch-card formats, half-baked hobby-shop implementations of CCSDS standards, and proprietary formats that often resemble the aforementioned punch-card formats.
+Like it says in the [README](https://github.com/DigitalArsenal/spacedatastandards.org/blob/master/README.md), we're here to create new modern data standards for space data. The current state of standardization in government and industry is somewhere between punch-card formats, implementations of CCSDS standards, and proprietary formats that often resemble the aforementioned punch-card formats.
 
 ## Components
 
