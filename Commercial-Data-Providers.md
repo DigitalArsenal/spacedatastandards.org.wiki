@@ -26,7 +26,6 @@
 * [Seradata](http://www.seradata.com)
 * [Share My Space](https://www.sharemyspace.space)
 * [Space Environment Technologies](https://spacewx.com)
-* [SpaceX](www.spacex.com)
 * [Spire Global](https://www.spire.com/en)
 * [Starlink](https://www.starlink.com)
 * [THOTH](http://thothx.com)
