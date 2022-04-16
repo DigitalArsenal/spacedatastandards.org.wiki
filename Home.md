@@ -8,13 +8,11 @@ Like it says in the [README](https://github.com/DigitalArsenal/spacedatastandard
 2. A decentralized PKI system for identity management, digital signing, and encryption (KEYMASTER)
 3. An efficient distribution system that can use both centralized and decentralized networks (KEYSPACE)
 
-## Government Data Providers
+## Data Providers
 
-For a list, visit the Government Data Providers page.
+###  [Government Data Providers](https://github.com/DigitalArsenal/spacedatastandards.org/wiki/Government-Data-Providers).
 
+### [Commercial Data Providers](https://github.com/DigitalArsenal/spacedatastandards.org/wiki/Commercial-Data-Providers).
 
-## Commercial Data Providers
-
-For a list, visit the Commercial Data Providers page.
-
+### [Non-Profit Data Providers](https://github.com/DigitalArsenal/spacedatastandards.org/wiki/Non-Profit-Data-Providers).
 
