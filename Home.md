@@ -14,5 +14,5 @@ Like it says in the [README](https://github.com/DigitalArsenal/spacedatastandard
 
 ### [Commercial Data Providers](https://github.com/DigitalArsenal/spacedatastandards.org/wiki/Commercial-Data-Providers)
 
-### [Non-Profit Data Providers](https://github.com/DigitalArsenal/spacedatastandards.org/wiki/Non-Profit-Data-Providers)
+### [Non-Profit Data Providers](https://en.wikipedia.org/wiki/List_of_non-profit_space_agencies) (External)
 
