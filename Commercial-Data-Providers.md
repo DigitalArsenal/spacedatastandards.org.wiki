@@ -1,3 +1,5 @@
+* [Spacecraft Manufacturers](https://en.wikipedia.org/wiki/List_of_spacecraft_manufacturers) (External)
+* [Private Spaceflight Companies](https://en.wikipedia.org/wiki/List_of_private_spaceflight_companies) (External)
 * [a.i. solutions](https://ai-solutions.com/)
 * [ANSYS Government Solutions](https://www.agi.com/)
 * [ANDURIL](https://www.anduril.com/)
