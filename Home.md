@@ -10,7 +10,7 @@ Like it says in the [README](https://github.com/DigitalArsenal/spacedatastandard
 
 ## Data Providers
 
-###  [Government Data Providers](https://github.com/DigitalArsenal/spacedatastandards.org/wiki/Government-Data-Providers)
+###  [Government Data Providers](https://en.wikipedia.org/wiki/List_of_government_space_agencies)
 
 ### [Commercial Data Providers](https://github.com/DigitalArsenal/spacedatastandards.org/wiki/Commercial-Data-Providers)
 
