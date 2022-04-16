@@ -2,7 +2,7 @@
 
 Like it says in the [README](https://github.com/DigitalArsenal/spacedatastandards.org/blob/master/README.md), we're here to create new modern data standards for space data. The current state of standardization in government and industry is somewhere between punch-card formats, half-baked hobby-shop implementations of CCSDS standards, and proprietary formats that often resemble the aforementioned punch-card formats.
 
-## The total solution
+## Components
 
 1. Modern data standards with minimal overlap between message types, efficient serialization (this project)
 2. A decentralized PKI system for identity management, digital signing, and encryption (KEYMASTER)
@@ -10,7 +10,7 @@ Like it says in the [README](https://github.com/DigitalArsenal/spacedatastandard
 
 ## Data Providers
 
-###  [Government Data Providers](https://en.wikipedia.org/wiki/List_of_government_space_agencies)
+###  [Government Data Providers](https://en.wikipedia.org/wiki/List_of_government_space_agencies) (External)
 
 ### [Commercial Data Providers](https://github.com/DigitalArsenal/spacedatastandards.org/wiki/Commercial-Data-Providers)
 
